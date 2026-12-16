@@ -1,0 +1,45 @@
+name: Hata bildir
+description: "Yazım hatası, taşan ya da kesilen satır, çevrilmemiş yer ya da donma"
+title: "[v1.0] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Teşekkürler. Kurulum soruları için önce sitedeki SSS'ye bakın: https://tetsu859.com/sss/
+  - type: dropdown
+    id: surum
+    attributes:
+      label: "Yama sürümü"
+      description: "Hangi sürümü kurdunuz?"
+      options:
+        - v1.0
+    validations:
+      required: true
+  - type: input
+    id: nerede
+    attributes:
+      label: "Nerede oynuyorsun?"
+      description: "Emülatör ve sürümü (ör. melonDS 1.0) ya da konsol ve flaş kart"
+    validations:
+      required: true
+  - type: textarea
+    id: neresi
+    attributes:
+      label: "Oyunun neresinde?"
+      description: "Bölüm, yer, sahne"
+    validations:
+      required: true
+  - type: textarea
+    id: ne
+    attributes:
+      label: "Ne gördün?"
+      description: "Yazım hatası, taşan satır, çevrilmemiş yer, donma; doğrusu ne olmalı?"
+    validations:
+      required: true
+  - type: textarea
+    id: ekran
+    attributes:
+      label: "Ekran görüntüsü"
+      description: "Görüntüyü bu kutuya sürükleyip bırakın. Hatayı bulmamızı çok kolaylaştırır."
+    validations:
+      required: false

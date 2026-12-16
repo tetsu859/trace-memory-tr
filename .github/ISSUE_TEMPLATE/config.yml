@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Kurulum ve SSS"
+    url: "https://tetsu859.com/sss/"
+    about: "Yamayı uygulama, SHA-1 denetimi, güncelleme ve kayıt soruları"
+  - name: "Tüm çeviriler ve tarayıcıda yamalama"
+    url: "https://tetsu859.com/trace-memory/"
+    about: "Trace Memory sayfası"
