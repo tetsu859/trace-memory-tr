@@ -85,7 +85,8 @@ Ortam      Durum
 melonDS    denendi
 DeSmuME    denenmedi
 Flaş kart  denenmedi
-DSi        denenmedi
+DSi        denendi, çalışıyor (kısa süre, 15-20 dk; sorun
+           görülmedi): gerçek DSi, TWiLight Menu++ ile SD karttan
 3DS        denenmedi
 
 Tablo sitedeki Ayrıntılar penceresiyle aynıdır. "denenmedi" çalışmaz
@@ -109,7 +110,10 @@ melonDS ile test edildi. Oyunun hangi bölümlerinin oyun içinde baştan
 sona görüldüğü kayıtlı değil; ilerleyen bölümlerden gelen bildirimler
 bu yüzden özellikle değerli.
 
-Gerçek konsolda (flaş kart), DSi'de ve 3DS'te denenmedi.
+Gerçek DSi, TWiLight Menu++ ile SD karttan: denendi, çalışıyor
+(kısa süre, 15-20 dk; sorun görülmedi).
+
+Flaş kartta ve 3DS'te denenmedi.
 
 ------------------------------------------------------------
 KAYIT DOSYASI

@@ -65,7 +65,7 @@ Kişi adları, "Trace" ve "DTS" aynen bırakıldı. Logolar, imzalar ve el yazı
 | melonDS | denendi |
 | DeSmuME | denenmedi |
 | Flaş kart | denenmedi |
-| DSi | denenmedi |
+| DSi | denendi, çalışıyor (kısa süre, 15-20 dk; sorun görülmedi): gerçek DSi, TWiLight Menu++ ile SD karttan |
 | 3DS | denenmedi |
 
 Tablo sitedeki Ayrıntılar penceresiyle aynıdır. "denenmedi" çalışmaz demek değil, bizim denemediğimiz demektir; denediyseniz [Issues](../../issues) bölümünden bildirin.
@@ -79,7 +79,9 @@ Tablo sitedeki Ayrıntılar penceresiyle aynıdır. "denenmedi" çalışmaz deme
 
 melonDS ile test edildi. Oyunun hangi bölümlerinin oyun içinde baştan sona görüldüğü kayıtlı değil; ilerleyen bölümlerden gelen bildirimler bu yüzden özellikle değerli.
 
-Gerçek konsolda (flaş kart), DSi'de ve 3DS'te denenmedi.
+Gerçek DSi, TWiLight Menu++ ile SD karttan: denendi, çalışıyor (kısa süre, 15-20 dk; sorun görülmedi).
+
+Flaş kartta ve 3DS'te denenmedi.
 
 ## Kayıt dosyası
 
